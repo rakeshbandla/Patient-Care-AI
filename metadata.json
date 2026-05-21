@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Patient Care",
+  "description": "A personal health companion for patients in India to understand prescriptions, follow treatments, and manage daily medication schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
